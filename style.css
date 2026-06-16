@@ -1,0 +1,9 @@
+/* Animación suave para las filas nuevas que agreguemos */
+tr {
+    transition: all 0.3s ease;
+}
+
+/* Estilo para personalizar los inputs de tipo fecha */
+input[type="date"] {
+    font-family: inherit;
+}
